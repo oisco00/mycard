@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="hair" x1="0" x2="1">
+      <stop offset="0%" stop-color="#8e70ff"/>
+      <stop offset="100%" stop-color="#ff87c9"/>
+    </linearGradient>
+    <linearGradient id="clothes" x1="0" x2="1">
+      <stop offset="0%" stop-color="#78ffe2"/>
+      <stop offset="100%" stop-color="#86b4ff"/>
+    </linearGradient>
+  </defs>
+  <circle cx="160" cy="98" r="58" fill="#ffe6d7"/>
+  <path d="M92 108c6-53 44-78 68-78 39 0 74 29 74 80-11-12-28-18-49-18-28 0-54 10-93 16z" fill="url(#hair)"/>
+  <path d="M105 88c18-24 35-35 57-35 30 0 54 21 63 38-17-7-34-9-52-8-27 1-47 8-68 18 2-6 0-8 0-13z" fill="#7f5ff5" opacity="0.7"/>
+  <circle cx="139" cy="101" r="5" fill="#5a3774"/>
+  <circle cx="182" cy="101" r="5" fill="#5a3774"/>
+  <path d="M144 126c10 8 23 8 33 0" stroke="#ef7f9a" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M98 220c18-34 47-52 62-52s43 18 61 52" fill="url(#clothes)"/>
+  <path d="M84 264c6-29 18-43 34-53 14 18 29 27 42 27 14 0 29-9 42-27 16 10 28 24 34 53H84z" fill="url(#clothes)"/>
+  <circle cx="103" cy="70" r="9" fill="#ffe96f"/>
+  <circle cx="226" cy="62" r="8" fill="#fff" opacity="0.85"/>
+  <path d="M249 95l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#ffb0de"/>
+</svg>

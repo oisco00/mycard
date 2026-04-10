@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 나만의 캐릭터 프로필 카드 생성기</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-wrap" aria-hidden="true">
+    <img src="assets/stars.svg" alt="" class="bg-stars" />
+    <img src="assets/sparkle-left.svg" alt="" class="bg-deco deco-left" />
+    <img src="assets/sparkle-right.svg" alt="" class="bg-deco deco-right" />
+  </div>
+
+  <main class="page-shell">
+    <section class="hero panel show" id="introSection">
+      <div class="hero-badge">OFFLINE AI CARD MAKER</div>
+      <h1>AI 나만의 캐릭터 프로필 카드 생성기</h1>
+      <p class="hero-desc">
+        내 정보를 입력하면, AI 느낌의 규칙형 로직이 나만의 캐릭터 소개 문구를 만들어줘요.<br />
+        게임 캐릭터 카드와 아이돌 포토카드 느낌으로 반짝이는 결과를 확인해보세요.
+      </p>
+
+      <div class="feature-row">
+        <div class="feature-chip">
+          <img src="assets/icon-star.svg" alt="별 아이콘" />
+          <span>귀여운 포토카드 스타일</span>
+        </div>
+        <div class="feature-chip">
+          <img src="assets/icon-heart.svg" alt="하트 아이콘" />
+          <span>입력만 하면 자동 소개 생성</span>
+        </div>
+        <div class="feature-chip">
+          <img src="assets/icon-crown.svg" alt="왕관 아이콘" />
+          <span>모바일에서도 예쁜 카드</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-grid">
+      <section class="panel form-panel show" id="formSection">
+        <div class="section-title-wrap">
+          <p class="section-kicker">STEP 1</p>
+          <h2>내 캐릭터 정보 입력</h2>
+        </div>
+
+        <form id="profileForm" class="profile-form">
+          <label>
+            <span>이름</span>
+            <input type="text" id="name" placeholder="예: 김하늘" required />
+          </label>
+
+          <label>
+            <span>별명</span>
+            <input type="text" id="nickname" placeholder="예: 번개토끼" required />
+          </label>
+
+          <label>
+            <span>취미</span>
+            <input type="text" id="hobby" placeholder="예: 그림 그리기, 게임, 춤추기" required />
+          </label>
+
+          <label>
+            <span>좋아하는 색</span>
+            <input type="text" id="favoriteColor" placeholder="예: 보라색" required />
+          </label>
+
+          <label>
+            <span>장래희망</span>
+            <input type="text" id="dream" placeholder="예: 게임 개발자" required />
+          </label>
+
+          <div class="keyword-block">
+            <span class="keyword-title">나의 성격 키워드 3개</span>
+            <div class="keyword-grid">
+              <input type="text" id="keyword1" placeholder="예: 활발함" required />
+              <input type="text" id="keyword2" placeholder="예: 상상력" required />
+              <input type="text" id="keyword3" placeholder="예: 책임감" required />
+            </div>
+          </div>
+
+          <button type="submit" class="main-btn generate-btn">✨ 캐릭터 카드 만들기</button>
+        </form>
+      </section>
+
+      <section class="panel result-panel" id="resultSection">
+        <div class="section-title-wrap">
+          <p class="section-kicker">STEP 2</p>
+          <h2>결과 저장용 화면</h2>
+        </div>
+
+        <div class="save-guide">
+          <img src="assets/icon-camera.svg" alt="카메라 아이콘" />
+          <p>카드가 완성되면 이 화면을 캡처해서 저장해보세요!</p>
+        </div>
+
+        <div class="card-stage" id="cardStage">
+          <article class="character-card" id="characterCard">
+            <div class="card-shine"></div>
+            <div class="card-top">
+              <span class="rarity-badge" id="rarityBadge">GRADE S</span>
+              <span class="level-badge" id="levelBadge">LV. 00</span>
+            </div>
+
+            <div class="card-photo-zone">
+              <div class="photo-frame">
+                <img src="assets/character-bust.svg" alt="캐릭터 장식 이미지" class="character-illustration" />
+              </div>
+              <div class="mini-stickers">
+                <img src="assets/icon-star.svg" alt="별" />
+                <img src="assets/icon-heart.svg" alt="하트" />
+                <img src="assets/icon-crown.svg" alt="왕관" />
+              </div>
+            </div>
+
+            <div class="card-content">
+              <h3 id="cardName">나만의 캐릭터</h3>
+              <p class="one-line" id="oneLine">입력한 정보를 바탕으로 멋진 소개가 여기에 나타나요.</p>
+
+              <div class="info-box">
+                <h4>성격 설명</h4>
+                <p id="personalityText">이름, 취미, 장래희망, 성격 키워드를 입력하면 자동으로 캐릭터 소개가 생성됩니다.</p>
+              </div>
+
+              <div class="info-box">
+                <h4>대표 능력 3가지</h4>
+                <ul id="abilityList">
+                  <li>아이디어 파워</li>
+                  <li>친화력 업</li>
+                  <li>도전 에너지</li>
+                </ul>
+              </div>
+
+              <div class="card-bottom-grid">
+                <div class="mini-box">
+                  <span class="mini-label">추천 상징색</span>
+                  <strong id="symbolColor">반짝 보라</strong>
+                </div>
+                <div class="mini-box">
+                  <span class="mini-label">캐릭터 태그</span>
+                  <strong id="tagText">#나만의스타</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="result-actions dual-actions">
+          <button type="button" class="main-btn save-btn" id="saveButton">🖼 카드 이미지 저장</button>
+          <button type="button" class="main-btn secondary-btn" id="resetButton">다시 만들기</button>
+        </div>
+        <p class="save-tip">저장 버튼을 누르면 현재 카드 내용이 SVG 이미지 파일로 저장됩니다.</p>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

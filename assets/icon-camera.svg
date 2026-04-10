@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="camG" x1="0" x2="1">
+      <stop offset="0%" stop-color="#8fffe9"/>
+      <stop offset="100%" stop-color="#9a8cff"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="18" width="48" height="32" rx="8" fill="url(#camG)"/>
+  <rect x="18" y="12" width="12" height="8" rx="3" fill="#dcfff9"/>
+  <circle cx="32" cy="34" r="11" fill="#ffffff" opacity="0.92"/>
+  <circle cx="32" cy="34" r="6" fill="#8e7fff"/>
+</svg>
